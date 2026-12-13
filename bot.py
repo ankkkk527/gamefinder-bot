@@ -155,6 +155,7 @@ async def handle_text(update: Update, context: ContextTypes.DEFAULT_TYPE):
 
 def main():
     """Botni ishga tushirish"""
+    import asyncio
     print("🤖 GameFinder Bot ishga tushmoqda...")
     
     app = ApplicationBuilder().token(TELEGRAM_TOKEN).build()
@@ -168,6 +169,8 @@ def main():
     print("✅ Bot muvaffaqiyatli ishga tushdi!")
     print("📱 Telegramdan botga rasm yuboring...")
     
+    loop = asyncio.new_event_loop()
+    asyncio.set_event_loop(loop)
     app.run_polling(allowed_updates=Update.ALL_TYPES)
 
 
