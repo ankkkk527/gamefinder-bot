@@ -115,19 +115,29 @@ async def get_game_name_from_ai(image_base64: str) -> str:
                     },
                     {
                         "type": "text",
-                        "text": """Bu rasmda qaysi mobil o'yin ko'rinyapti?
+                        "text": """Bu rasmda qaysi o'yin ko'rinyapti? Mobil, konsol, PC, retro — har qanday o'yin bo'lishi mumkin.
+
+Rasmni tahlil qil:
+- Grafika uslubi (qora-oq, pixel, 3D, 2D, retro)
+- Personaj ko'rinishi va uslubi
+- Muhit va fon
+- O'yin atmosferasi
+- Ekranda yozuv yoki logo bormi
+
+MASHHUR O'YINLAR MISOLLARI:
+- Qora-oq grafika, kichik bolakay: LIMBO
+- Qora-oq, ip bola: LIMBO yoki Inside
+- Pixel art, yer qazish: Terraria yoki Minecraft
+- Qizil-oq rangli shooter: Standoff 2
+- Yumaloq minimap, shooter: Call of Duty Mobile
+- Ochiq dunyo, 3rd person: PUBG Mobile
 
 FAQAT o'yin nomini yoz, boshqa hech narsa yozma.
-Masalan: Standoff 2
+Masalan: LIMBO
+Yoki: Standoff 2
 Yoki: Minecraft
-Yoki: PUBG Mobile
 
-Agar bilmasang: UNKNOWN
-
-MUHIM:
-- Standoff 2: CS:GO uslubi, taymer yuqorida, jamoalar hisobi, minimap YOQ
-- Call of Duty Mobile: yumaloq minimap BOR
-- PUBG Mobile: 3rd person, ochiq dunyo"""
+Agar hech qanday o'yinga o'xshamasa: UNKNOWN"""
                     }
                 ]
             }
