@@ -106,10 +106,10 @@ Rasmni JUDA DIQQAT BILAN tahlil qiling:
 5. Rang sxemasi va unikal elementlar
 
 MUHIM FARQLAR:
-- Standoff 2: CS:GO uslubi, Axlebrand logosi, yumaloq minimap YOQ
-- Call of Duty Mobile: yumaloq minimap BOR, murakkab HUD
-- PUBG Mobile: tashqi ko'rinish, keng xarita
-- Free Fire: kichikroq personajlar, boshqa UI
+- Standoff 2 (Axlebrand): CS:GO uslubi FPS, yuqorida "01:25" kabi taymer, "3v3" yoki "5v5" ko'rsatkich, to'q kulrang/qora UI, o'ng pastda qurol ikonkasi, yumaloq minimap YOQ, ekran yuqorisida jamoalar hisobi
+- Call of Duty Mobile: yumaloq minimap BOR, murakkab HUD, ko'p tugmalar
+- PUBG Mobile: tashqi ko'rinish (3rd person), keng ochiq dunyo xaritasi
+- Free Fire: kichikroq personajlar, boshqa UI rang sxemasi
 
 ESKI O'YINLAR ham aniqlay olasiz:
 - Pixel art ko'rsangiz: Terraria, Stardew Valley, va boshqalar
