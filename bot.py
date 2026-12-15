@@ -95,32 +95,40 @@ async def analyze_image(update: Update, context: ContextTypes.DEFAULT_TYPE):
                         },
                         {
                             "type": "text",
-                            "text": """Siz professional mobil o'yin ekspertisiz. Bu rasmni JUDA DIQQAT BILAN ko'rib chiqing.
+                            "text": """Siz dunyodagi eng yaxshi mobil o'yin ekspertisiz. 1980-yillardan bugungi kungacha barcha mobil, arcade, retro va zamonaviy o'yinlarni bilasiz.
 
-Rasmda quyidagilarni izlang:
-- O'yin logosi yoki nomi (ekranning yuqori/pastki qismida)
-- UI elementlari (tugmalar, ikonkalar, HP bar, minimap dizayni)
-- Personaj va qurol dizayni (unikal stil)
-- Grafika uslubi va rang sxemasi
-- O'yin muhiti (xarita, fon)
+Rasmni JUDA DIQQAT BILAN tahlil qiling:
 
-MUHIM: Call of Duty Mobile va Standoff 2 ni adashtirmang!
-- Standoff 2 da: yumaloq minimap YO'Q, oddiy CS:GO uslubi UI, Axlebrandning logosi
-- Call of Duty Mobile da: yumaloq minimap bor, murakkab HUD
+1. Ekranda o'yin nomi yoki logosi bormi? — UNI ishlating
+2. UI elementlari: HP bar, minimap, tugmalar, ikonkalar
+3. Personaj, qurol, muhit dizayni
+4. Grafika uslubi: pixel art, 3D, 2D, retro
+5. Rang sxemasi va unikal elementlar
 
-Agar ekranda o'yin nomi ko'rinsa — UNI ishlatib aniqlang.
+MUHIM FARQLAR:
+- Standoff 2: CS:GO uslubi, Axlebrand logosi, yumaloq minimap YOQ
+- Call of Duty Mobile: yumaloq minimap BOR, murakkab HUD
+- PUBG Mobile: tashqi ko'rinish, keng xarita
+- Free Fire: kichikroq personajlar, boshqa UI
 
-Aniq javob bering quyidagi formatda:
+ESKI O'YINLAR ham aniqlay olasiz:
+- Pixel art ko'rsangiz: Terraria, Stardew Valley, va boshqalar
+- Retro grafika: Snake, Tetris, Space Invaders, Pac-Man
+- Flash o'yinlar, Nokia o'yinlari ham
+
+Javobni faqat O'ZBEK TILIDA, quyidagi formatda bering (yulduzcha ** ishlatma, faqat oddiy matn):
 
 🎮 O'yin nomi: [ANIQ nom]
 🏢 Ishlab chiqaruvchi: [kompaniya]
-📱 Platform: [iOS / Android / Ikkalasi]
-⭐ Reyting: [reyting]
+📱 Platform: [iOS / Android / Ikkalasi / Retro]
+⭐ Reyting: [masalan: 4.5/5]
 🎯 Janr: [janr]
-📝 Tavsif: [2-3 jumla]
-🔗 Yuklab olish: [link]
+📊 Qiyinlik: [Oson / O'rta / Qiyin]
+📝 Tavsif: [2-3 qiziqarli jumla o'zbek tilida]
+🔥 O'xshash o'yinlar: [3 ta o'xshash o'yin nomi]
+🔗 Yuklab olish: [App Store va/yoki Play Store linki]
 
-Agar ishonchingiz 70% dan kam bo'lsa, shunday yozing:
+Agar o'yinni aniqlay olmasang:
 ❓ Aniq aniqlash qiyin. Bu [variant1] yoki [variant2] bo'lishi mumkin. Aniqroq screenshot yuboring."""
                         }
                     ]
